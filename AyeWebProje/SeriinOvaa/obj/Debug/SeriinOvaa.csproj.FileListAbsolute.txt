@@ -1,0 +1,11 @@
+D:\AyeWebProje\SeriinOvaa\bin\Debug\SeriinOvaa.exe.config
+D:\AyeWebProje\SeriinOvaa\bin\Debug\SeriinOvaa.exe
+D:\AyeWebProje\SeriinOvaa\bin\Debug\SeriinOvaa.pdb
+D:\AyeWebProje\SeriinOvaa\obj\Debug\SeriinOvaa.csproj.AssemblyReference.cache
+D:\AyeWebProje\SeriinOvaa\obj\Debug\SeriinOvaa.Form1.resources
+D:\AyeWebProje\SeriinOvaa\obj\Debug\SeriinOvaa.FormMudur.resources
+D:\AyeWebProje\SeriinOvaa\obj\Debug\SeriinOvaa.Properties.Resources.resources
+D:\AyeWebProje\SeriinOvaa\obj\Debug\SeriinOvaa.csproj.GenerateResource.cache
+D:\AyeWebProje\SeriinOvaa\obj\Debug\SeriinOvaa.csproj.CoreCompileInputs.cache
+D:\AyeWebProje\SeriinOvaa\obj\Debug\SeriinOvaa.exe
+D:\AyeWebProje\SeriinOvaa\obj\Debug\SeriinOvaa.pdb
